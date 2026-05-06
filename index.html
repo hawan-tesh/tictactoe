@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+  <h1>Tic Tac Toe</h1>
+
+  <!-- 🎮 MODE SELECTION -->
+  <div id="modeSelect">
+    <button id="singleBtn">Single Player</button>
+    <button id="twoBtn">Two Player</button>
+  </div>
+
+  <!-- 👤 NAME INPUT (hidden initially) -->
+  <div class="names" id="nameBox" style="display:none;">
+    <input type="text" id="playerX" placeholder="Player X Name">
+
+    <!-- only shown in 2 player -->
+    <input type="text" id="playerO" placeholder="Player O Name" style="display:none;">
+
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <h2 id="status">Choose a mode</h2>
+
+  <!-- 🎯 BOARD -->
+  <div class="board">
+    <div class="cell" data-i="0"></div>
+    <div class="cell" data-i="1"></div>
+    <div class="cell" data-i="2"></div>
+    <div class="cell" data-i="3"></div>
+    <div class="cell" data-i="4"></div>
+    <div class="cell" data-i="5"></div>
+    <div class="cell" data-i="6"></div>
+    <div class="cell" data-i="7"></div>
+    <div class="cell" data-i="8"></div>
+  </div>
+
+  <button id="resetBtn">Reset</button>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
